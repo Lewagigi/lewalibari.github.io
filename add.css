@@ -1,52 +1,48 @@
 
+
+
     
   
-    margin: -4px 0 0 9px;
-    border-right: 1.8px solid var(--gold-dark);
-    border-bottom: 1.8px solid var(--gold-dark);
-    transform: rotate(45deg);
-    transition: transform var(--transition);
+/* =========================================================
+   LEWALIBARI RÉGIS — FEUILLE DE STYLE COMPLÈTE
+   Identité : bleu marine, or et ivoire
+   Navigation • Sous-menu • Sections • Responsive
+   ========================================================= */
+
+/* 1. VARIABLES */
+:root {
+    color-scheme: light;
+    --primary: #172b4d;
+    --primary-light: #29456f;
+    --primary-deep: #0e1c33;
+    --gold: #c9a45c;
+    --gold-dark: #987438;
+    --gold-light: #f5efe2;
+    --gold-pale: #fcf9f2;
+    --background: #fbfaf7;
+    --surface: #ffffff;
+    --text: #293548;
+    --muted: #687386;
+    --border: #e8e3d9;
+    --green: #386b54;
+    --radius: 18px;
+    --shadow: 0 8px 25px rgba(23, 43, 77, .07);
+    --shadow-hover: 0 16px 38px rgba(23, 43, 77, .13);
+    --transition: .25s ease;
 }
 
-.nav-dropdown[open] > summary::after {
-    margin-top: 4px;
-    transform: rotate(225deg);
+/* 2. BASE ET RÉINITIALISATION */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
 }
 
-.nav-dropdown[open] > summary {
-    border-color: rgba(201, 164, 92, .35);
-    background: var(--gold-light);
-}
+html {
+    width: 100%;
+    scroll-behavior: smooth;
+    scroll-padding-top: 105px;
 
-.nav-submenu {
-    position: absolute;
-    top: calc(100% + 12px);
-    left: 0;
-    z-index: 1100;
-    display: none;
-    width: 320px;
-    max-width: calc(100vw - 32px);
-    max-height: min(70vh, 460px);
-    padding: 9px;
-    overflow-y: auto;
-    overscroll-behavior: contain;
-    border: 1px solid rgba(201, 164, 92, .32);
-    border-radius: 16px;
-    background: #fff;
-    box-shadow: 0 20px 48px rgba(16, 31, 56, .18);
-}
+Votre bibliothèque de fichiers est pleine. Les nouveaux fichiers ne seront pas enregistrés dans votre bibliothèque, mais vous pouvez quand même les utiliser dans ce chat. Pour stocker de nouveaux fichiers pour plus tard, libérez de l’espace ou augmentez votre espace de stockage.
 
-.nav-dropdown[open] > .nav-submenu {
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-    animation: submenu-appear .18s ease-out;
-}
 
-.nav-submenu a {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    min-height: 43px;
-    padding: 10px 12px;
-    border: 1px solid transparent;
